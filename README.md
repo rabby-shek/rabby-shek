@@ -3,7 +3,7 @@
 
 - 🔭 I’m currently working on **NovaScript** (Custom Script Language)
 
-- 👨‍💻 All of my projects are available at [[https://rabby-shek.github.io/suvo-portfolio/](https://rabby-shek.github.io/suvo-portfolio/)](https://suvo-portfolio-steel.vercel.app/)
+- 👨‍💻 All of my projects are available at [https://suvo-portfolio-steel.vercel.app/)
 
 - 📫 How to reach me **rabbyshek1998@gmail.com**
 
